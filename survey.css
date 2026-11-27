@@ -1,0 +1,197 @@
+/*  Reset & base  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #f4f6f9;
+}
+
+
+/*  Header  */
+
+.site-header {
+    background-color: #002147;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 30px;
+    border-bottom: 4px solid #D4AF37;
+}
+
+.site-header h1 {
+    font-size: 24px;
+}
+
+.practice-note {
+    text-align: center;
+    font-size: 13px;
+    color: #555555;
+    padding: 8px 15px;
+}
+
+
+/*  Banner with overlay title  */
+
+.banner {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 33, 71, 0.6);
+}
+
+.banner h2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    color: #ffffff;
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+
+/*  Progress indicator  */
+
+.progress {
+    max-width: 800px;
+    margin: 25px auto 10px auto;
+    padding: 0 15px;
+}
+
+.progress ol {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+
+.step {
+    flex: 1;
+    text-align: center;
+    padding: 12px 8px;
+    background-color: #e3e7ec;
+    color: #555555;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.step.current {
+    background-color: #D4AF37;
+    color: #002147;
+    font-weight: bold;
+}
+
+
+/* ===== Form ===== */
+
+.form-area {
+    max-width: 700px;
+    margin: 20px auto 50px auto;
+    padding: 0 15px;
+}
+
+fieldset {
+    background-color: #ffffff;
+    border: 2px solid #002147;
+    border-radius: 8px;
+    padding: 22px;
+}
+
+legend {
+    color: #002147;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+
+/* Label on top, input below */
+
+.form-group label,
+.form-group .group-label {
+    display: block;
+    font-weight: bold;
+    color: #002147;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="date"],
+.form-group select {
+    display: block;
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #888888;
+    border-radius: 4px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid #D4AF37;
+    border-color: #002147;
+}
+
+
+/* Radio options sit side by side, with their own labels */
+
+.radio-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 6px;
+}
+
+.radio-row label {
+    display: inline;
+    font-weight: normal;
+    color: #222222;
+    margin: 0 16px 0 0;
+}
+
+
+/*  Small screens */
+
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .site-header h1 {
+        font-size: 20px;
+    }
+    .banner h2 {
+        font-size: 24px;
+    }
+    .progress ol {
+        flex-direction: column;
+    }
+}

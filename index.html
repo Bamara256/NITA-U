@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uganda National IT Skills Assessment 2026 (Practice Form)</title>
+    <link rel="stylesheet" href="survey.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <img src="uganda_coat_of_arms.png" alt="Emblem placeholder" style="max-width:80px;">
+        <h1>National Information Technology Authority &mdash; Uganda</h1>
+    </header>
+
+    <p class="practice-note">Practice form for a web-design exercise. It is not an official survey and does not submit or store any data.</p>
+
+    <section class="banner">
+        <img src="survey-banner.jpg" alt="People working with computers and technology">
+        <h2>Uganda National IT Skills Assessment 2026</h2>
+    </section>
+
+    <nav class="progress" aria-label="Survey progress">
+        <ol>
+            <li class="step current" aria-current="step">Step 1 &mdash; Respondent Details</li>
+            <li class="step">Step 2 &mdash; Skills Assessment</li>
+            <li class="step">Step 3 &mdash; Submit</li>
+        </ol>
+    </nav>
+
+    <main class="form-area">
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Respondent Details</legend>
+
+                <div class="form-group">
+                    <label for="title">Title</label>
+                    <select id="title" name="title">
+            <option value="">-- Select title --</option>
+            <option value="mr">Mr</option>
+            <option value="mrs">Mrs</option>
+            <option value="ms">Ms</option>
+            <option value="dr">Dr</option>
+          </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" minlength="4" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone (format: +256XXXXXXXXX)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+256700000000" pattern="\+256[0-9]{9}" title="Enter +256 followed by 9 digits, e.g. +256700000000">
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+
+                <div class="form-group">
+                    <span class="group-label" id="gender-label">Gender</span>
+                    <div class="radio-row" role="radiogroup" aria-labelledby="gender-label">
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                        <input type="radio" id="no-say" name="gender" value="prefer-not-to-say">
+                        <label for="no-say">Prefer not to say</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="region">Region</label>
+                    <select id="region" name="region">
+            <option value="">-- Select region --</option>
+            <option value="central">Central</option>
+            <option value="eastern">Eastern</option>
+            <option value="northern">Northern</option>
+            <option value="western">Western</option>
+          </select>
+                </div>
+
+                <div class="form-group">
+                    <span class="group-label" id="category-label">Respondent Category</span>
+                    <div class="radio-row" role="radiogroup" aria-labelledby="category-label">
+                        <input type="radio" id="ict" name="category" value="ict-professional">
+                        <label for="ict">ICT Professional</label>
+                        <input type="radio" id="gov" name="category" value="government-officer">
+                        <label for="gov">Government Officer</label>
+                        <input type="radio" id="student" name="category" value="student">
+                        <label for="student">Student</label>
+                    </div>
+                </div>
+            </fieldset>
+
+        </form>
+    </main>
+
+</body>
+
+</html>
